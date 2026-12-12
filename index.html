@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <title>Grandêrar Burguer</title>
+</head>
+
+<body>
+    <Header>
+        <img src="Assests/Logo.png" class="logo" alt="Logotipo do Site" />
+        <nav class="navbar">
+            <ul>
+                <li><a href="#hero">Início</a></li>
+                <li><a href="#cardapio">Cardápio digital</a></li>
+                <li><a href="#quem-somos">Quem somos</a></li>
+                <li><a href="#contato">Entrar em contato</a></li>
+            </ul>
+        </nav>
+    </Header>
+
+    <!--  HERO  -->
+    <section id="hero" class="hero">
+        <div class="hero-conteudo">
+            <h1 class="hero-titulo">Grandêra Burger</h1>
+            <p class="hero-subtitulo">O sabor que desmonta você.</p>
+            <a href="#secao-anatomia" class="hero-btn">Conheça nosso burger</a>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 1: DESTAQUE DOS 3 MAIS VENDIDOS -->
+    <section id="secao-anatomia" class="anatomia-wrapper">
+        <div class="destaque-container">
+            <div class="destaque-visual">
+                <div class="destaque-glow"></div>
+                <div class="destaque-card-visual">
+                    <span class="destaque-rank" id="destaque-rank">#1 Mais Vendido</span>
+                    <div class="destaque-emoji" id="destaque-emoji">🍔</div>
+                    <p class="destaque-peso" id="destaque-peso">Blend 180g na Brasa</p>
+                </div>
+                <div class="destaque-controls">
+                    <button type="button" class="destaque-arrow" id="prev-burger" aria-label="Lanche anterior">‹</button>
+                    <div class="destaque-dots">
+                        <button type="button" class="dot active" data-index="0" aria-label="Lanche 1"></button>
+                        <button type="button" class="dot" data-index="1" aria-label="Lanche 2"></button>
+                        <button type="button" class="dot" data-index="2" aria-label="Lanche 3"></button>
+                    </div>
+                    <button type="button" class="destaque-arrow" id="next-burger" aria-label="Próximo lanche">›</button>
+                </div>
+            </div>
+
+            <div class="destaque-info">
+                <span class="destaque-label">Os Queridinhos da Casa</span>
+                <h2 id="destaque-titulo">Gran Dera Clássico</h2>
+                <p id="destaque-desc">Pão brioche selado na manteiga, blend 180g na brasa, cheddar duplo derretido, bacon crocante e molho especial da casa.</p>
+                <div class="destaque-tags" id="destaque-tags">
+                    <span>Pão Brioche</span>
+                    <span>Cheddar Duplo</span>
+                    <span>Bacon Crocante</span>
+                </div>
+                <div class="destaque-footer">
+                    <span class="destaque-preco" id="destaque-preco">R$ 34,90</span>
+                    <a id="destaque-whats" href="https://wa.me/5500000000000?text=Olá!%20Quero%20pedir%20o%20Gran%20Dera%20Clássico" target="_blank" rel="noopener" class="card-btn">Pedir Agora</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAIXA MARQUEE INFINITO -->
+    <div class="marquee-bar" aria-hidden="true">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>GRANDÊRAR BURGUER</span>
+                <span class="marquee-dot">•</span>
+                <span>FEITO NA BRASA</span>
+                <span class="marquee-dot">•</span>
+                <span>BLEND 180G</span>
+                <span class="marquee-dot">•</span>
+                <span>SABOR ARTESANAL</span>
+                <span class="marquee-dot">•</span>
+            </div>
+            <div class="marquee-content">
+                <span>GRANDÊRAR BURGUER</span>
+                <span class="marquee-dot">•</span>
+                <span>FEITO NA BRASA</span>
+                <span class="marquee-dot">•</span>
+                <span>BLEND 180G</span>
+                <span class="marquee-dot">•</span>
+                <span>SABOR ARTESANAL</span>
+                <span class="marquee-dot">•</span>
+            </div>
+            <div class="marquee-content">
+                <span>GRANDÊRAR BURGUER</span>
+                <span class="marquee-dot">•</span>
+                <span>FEITO NA BRASA</span>
+                <span class="marquee-dot">•</span>
+                <span>BLEND 180G</span>
+                <span class="marquee-dot">•</span>
+                <span>SABOR ARTESANAL</span>
+                <span class="marquee-dot">•</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- SEÇÃO 2: CARDÁPIO DIGITAL -->
+    <section id="cardapio" class="cardapio-section">
+        <div class="section-header">
+            <h2>Cardápio Digital</h2>
+            <p>Feitos na brasa, com ingredientes selecionados e muito sabor.</p>
+        </div>
+
+        <div class="cardapio-filtros" role="tablist" aria-label="Categorias do cardápio">
+            <button type="button" class="filtro-btn active" data-cat="todos">Todos</button>
+            <button type="button" class="filtro-btn" data-cat="promocao">Promoção</button>
+            <button type="button" class="filtro-btn" data-cat="combo">Combo Artesanal</button>
+        </div>
+
+        <div class="cardapio-grid">
+            <article class="burger-card" data-category="promocao">
+                <span class="card-badge">-17% Promo</span>
+                <img src="Assests/produtos/dbd80d77-1ed5-4115-b7dd-0f7ca945a6cf.webp" alt="2 Primórdios na promo + 2 guaravitas" class="card-img" loading="lazy" />
+                <h3>2 Primórdios na promo + 2 guaravitas</h3>
+                <p>Pão, blend 150g, mussarela fatiada e nosso molho artesanal de alho.</p>
+                <div class="card-footer">
+                    <span class="card-price">R$ 44,90</span>
+                    <a href="https://wa.me/5500000000000?text=Olá!%20Quero%20pedir%202%20Primórdios%20na%20promo%20+%202%20guaravitas" target="_blank" rel="noopener" class="card-btn">Pedir Agora</a>
+                </div>
+            </article>
+
+            <article class="burger-card" data-category="promocao">
+                <span class="card-badge">-6% Promo</span>
+                <img src="Assests/produtos/6811ca72-9c08-4009-a431-edf8e3621a46.webp" alt="2 Fatality na promo + 2 guaravitas" class="card-img" loading="lazy" />
+                <h3>2 Fatality na promo + 2 guaravitas</h3>
+                <p>Pão, blend 150g, fatias de cheddar, bacon e nosso molho artesanal de maionese de ervas.</p>
+                <div class="card-footer">
+                    <span class="card-price">R$ 44,90</span>
+                    <a href="https://wa.me/5500000000000?text=Olá!%20Quero%20pedir%202%20Fatality%20na%20promo%20+%202%20guaravitas" target="_blank" rel="noopener" class="card-btn">Pedir Agora</a>
+                </div>
+            </article>
+
+            <article class="burger-card" data-category="promocao">
+                <span class="card-badge">Mais Pedido</span>
+                <img src="Assests/produtos/4d44cc70-9f23-4d53-808d-e8bb511bc82c.webp" alt="2 Grandiosos na promo" class="card-img" loading="lazy" />
+                <h3>2 Grandiosos na promo</h3>
+                <p>Pão brioche, blend 150g, muçarela, bacon, anel de cebola e molho barbecue.</p>
+                <div class="card-footer">
+                    <span class="card-price">R$ 49,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá!%20Quero%20pedir%202%20Grandiosos%20na%20promo" target="_blank" rel="noopener" class="card-btn">Pedir Agora</a>
+                </div>
+            </article>
+
+            <article class="burger-card" data-category="combo">
+                <span class="card-badge">Combo</span>
+                <img src="Assests/produtos/0174b2b9-8733-416d-9f20-d5610abda650.webp" alt="2 artesanais + Refri garrafa Grátis" class="card-img" loading="lazy" />
+                <h3>2 artesanais + Refri garrafa Grátis</h3>
+                <p>2 hambúrgueres artesanais na brasa acompanhados de refrigerante garrafa grátis.</p>
+                <div class="card-footer">
+                    <span class="card-price">R$ 57,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá!%20Quero%20pedir%202%20artesanais%20+%20Refri%20garrafa%20Grátis" target="_blank" rel="noopener" class="card-btn">Pedir Agora</a>
+                </div>
+            </article>
+
+            <article class="burger-card" data-category="combo">
+                <span class="card-badge">Família</span>
+                <img src="Assests/produtos/082831ae-54f8-4e02-8809-8427b5e8d37d.webp" alt="3 artesanais + Refri garrafa Grátis" class="card-img" loading="lazy" />
+                <h3>3 artesanais + Refri garrafa Grátis</h3>
+                <p>3 hambúrgueres artesanais na brasa acompanhados de refrigerante garrafa grátis.</p>
+                <div class="card-footer">
+                    <span class="card-price">R$ 86,99</span>
+                    <a href="https://wa.me/5500000000000?text=Olá!%20Quero%20pedir%203%20artesanais%20+%20Refri%20garrafa%20Grátis" target="_blank" rel="noopener" class="card-btn">Pedir Agora</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- SEÇÃO 3: QUEM SOMOS & CONTATO -->
+    <section id="quem-somos" class="sobre-section">
+        <div class="sobre-content">
+            <h2>Quem Somos</h2>
+            <p>A <strong>Grandêrar Burguer</strong> nasceu da paixão por hambúrguer artesanal feito na brasa de verdade. Cada blend é preparado diariamente com carnes selecionadas, pão brioche macio e molhos exclusivos para entregar uma experiência inesquecível em cada mordida.</p>
+            <div class="sobre-info">
+                <div class="info-box">
+                    <h4>Horário</h4>
+                    <p>Terça a Domingo • 18h30 às 23h30</p>
+                </div>
+                <div class="info-box">
+                    <h4>Delivery & Retirada</h4>
+                    <p>Peça direto pelo WhatsApp sem taxa de app</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato" class="site-footer">
+        <p>© 2026 Grandêrar Burguer — Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Botão flutuante do WhatsApp -->
+    <a href="https://wa.me/5500000000000?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido." target="_blank" rel="noopener" class="whatsapp-float" aria-label="Pedir pelo WhatsApp">
+        <span>💬 Pedir no WhatsApp</span>
+    </a>
+</body>
+<script src="script.js"></script>
+
+</html>
